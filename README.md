@@ -1,3 +1,5 @@
+# OVERVIEW #
+
 This repository contains the complete simulation framework, dataset preprocessing pipeline, machine learning benchmarking suite, and process variability evaluation tools for a Gate-Overlapped Dielectric-Modulated Heterojunction Tunnel Field-Effect Transistor ($\text{DM H-TFET}$) Biosensor.
 
 By replacing computationally intensive Technology Computer-Aided Design (TCAD) numerical simulations with high-fidelity machine learning surrogates, this framework models non-linear sensing responses under realistic, non-uniform biomolecule spatial distributions while reducing computational simulation overhead by $\sim 99\%$.
